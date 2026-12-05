@@ -2,25 +2,35 @@ name: Generate Pacman Contribution Graph
 
 on:
   schedule:
-    - cron: "0 0 * * *" # roda todo dia
+    - cron: "17 0 * * *"
   workflow_dispatch:
+
+concurrency:
+  group: pacman-output
 
 jobs:
   generate:
+    permissions:
+      contents: write
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
-      - name: Generate pacman graph
-        uses: Platane/snk@v3
+      - name: Generate Pac-Man graphs
+        uses: abozanona/pacman-contribution-graph@main
         with:
-          github_user_name: lucaslimaoliveira
-          outputs: |
-            dist/pacman-contribution-graph.svg
-            dist/pacman-contribution-graph-dark.svg?palette=github-dark
+          github_user_name: ${{ github.repository_owner }}
+          games: pacman
 
-      - name: Push to output branch
-        uses: crazy-max/ghaction-github-pages@v3
+      - name: Verify light and dark SVG outputs
+        run: |
+          test -s dist/pacman-contribution-graph.svg
+          test -s dist/pacman-contribution-graph-dark.svg
+
+      - name: Publish graphs to the output branch
+        uses: crazy-max/ghaction-github-pages@v4.2.0
         with:
           target_branch: output
           build_dir: dist
+          keep_history: true
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

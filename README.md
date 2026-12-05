@@ -1,61 +1,51 @@
-<h2 align="left">Oi 👋 eu sou o Lucas Lima, desenvolvedor curioso e sempre explorando novas tecnologias.</h2>
+## Sobre mim
 
-Sou estudante de desenvolvimento no Instituto J&F, atualmente cursando a formação de desenvolvedor.
-Tenho maior interesse nas áreas de back-end e mobile, com foco em Java, onde gosto de trabalhar
-principalmente com lógica e criação de sistemas.
-Prefiro aprender na prática, desenvolvendo projetos e fortalecendo bem os fundamentos da programação.
+Sou o Lucas Lima, estagiário de desenvolvimento de sistemas na **JBS** e estudante no **Germinare Tech — Instituto J&F**. No estágio, trabalho com **C#, .NET Framework e SQL Server**.
 
-###
+Tenho interesse em desenvolvimento back-end, bancos de dados e arquitetura de software. Nos meus projetos pessoais e acadêmicos, venho estudando inteligência artificial e automação.
 
-<div align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="30" alt="java logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="30" alt="python logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="30" alt="kotlin logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="30" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="30" alt="css3 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="30" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="30" alt="postgresql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="30" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="30" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" height="30" alt="figma logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gimp/gimp-original.svg" height="30" alt="gimp logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=git" height="30" alt="git logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tomcat/tomcat-original.svg" height="30" alt="tomcat logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/androidstudio/3DDC84" height="30" alt="androidstudio logo"  />
-</div>
+## Tecnologias
 
-###
+<p align="center">
+  <img src="assets/badges/csharp.svg" alt="C#" width="59" height="29">
+  <img src="assets/badges/dotnetcore.svg" alt=".NET" width="69" height="29">
+  <img src="assets/badges/java.svg" alt="Java" width="68" height="29">
+  <img src="assets/badges/python.svg" alt="Python" width="83" height="29">
+  <img src="assets/badges/microsoftsqlserver.svg" alt="SQL Server" width="105" height="29">
+  <img src="assets/badges/postgresql.svg" alt="PostgreSQL" width="109" height="29">
+  <img src="assets/badges/mongodb.svg" alt="MongoDB" width="101" height="29">
+  <img src="assets/badges/redis.svg" alt="Redis" width="74" height="29">
+  <img src="assets/badges/langchain.svg" alt="LangChain" width="119" height="29">
+  <img src="assets/badges/git.svg" alt="Git" width="60" height="29">
+  <img src="assets/badges/github.svg" alt="GitHub" width="84" height="29">
+  <img src="assets/badges/githubactions.svg" alt="GitHub Actions" width="130" height="29">
+  <img src="assets/badges/azuredevops.svg" alt="Azure DevOps" width="124" height="29">
+  <img src="assets/badges/aws.svg" alt="AWS" width="71" height="29">
+  <img src="assets/badges/firebase.svg" alt="Firebase" width="91" height="29">
+  <img src="assets/badges/cloudflare.svg" alt="Cloudflare" width="102" height="29">
+  <img src="assets/badges/docker.svg" alt="Docker" width="84" height="29">
+  <img src="assets/badges/linux.svg" alt="Linux" width="73" height="29">
+  <img src="assets/badges/kubernetes.svg" alt="Kubernetes" width="108" height="29">
+  <img src="assets/badges/html5.svg" alt="HTML" width="77" height="29">
+  <img src="assets/badges/css3.svg" alt="CSS" width="65" height="29">
+  <img src="assets/badges/javascript.svg" alt="JavaScript" width="100" height="29">
+  <img src="assets/badges/typescript.svg" alt="TypeScript" width="104" height="29">
+  <img src="assets/badges/react.svg" alt="React" width="75" height="29">
+  <img src="assets/badges/kotlin.svg" alt="Kotlin" width="77" height="29">
+  <img src="assets/badges/androidstudio.svg" alt="Android Studio" width="130" height="29">
+</p>
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=lucaslimaoliveira&locale=pt-br&hide_title=false&layout=compact&card_width=320&langs_count=2&theme=dracula&hide_border=false" height="300" alt="languages graph"  />
-</div>
-
-<hr>
+## Minhas contribuições
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lucaslimaoliveira/lucaslimaoliveira/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/lucaslimaoliveira/lucaslimaoliveira/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/lucaslimaoliveira/lucaslimaoliveira/output/pacman-contribution-graph.svg">
+  <img src="https://raw.githubusercontent.com/lucaslimaoliveira/lucaslimaoliveira/output/pacman-contribution-graph.svg" width="1166" alt="Animação do Pac-Man com meu calendário de contribuições no GitHub">
 </picture>
 
-###
+## Contato
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/lucas-oliveira-851b653a8?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="47" height="35" alt="linkedin logo"  /></a>
-  <a href="mailto:lucaslbr1a2b@email.com" target="_blank"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="47" height="35" alt="gmail logo"  /></a>
-  <a href="mailto:lucas.lima@germinare.org.br" target="_blank"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/microsoft-outlook/default.svg" width="47" height="35" alt="microsoft-outlook logo"  /></a>
-  <a href="https://www.instagram.com/lucas_lima1929?igsh=MTFtenFlcGY3OXEweg==" target="_blank"><img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="47" height="35" alt="instagram logo"  /></a>  
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/lucas-oliveira-851b653a8"><img src="assets/badges/linkedin.svg" alt="LinkedIn" width="94" height="34"></a>
+  <a href="mailto:lucas.lima@germinare.org.br"><img src="assets/badges/email.svg" alt="E-mail" width="81" height="34"></a>
+  <a href="https://www.instagram.com/lucas_lima1929/"><img src="assets/badges/instagram.svg" alt="Instagram" width="103" height="34"></a>
+</p>
